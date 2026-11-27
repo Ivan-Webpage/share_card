@@ -262,7 +262,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "$320",
+                      "text": "$350",
                       "align": "end",
                       "color": "#ffffff"
                     }
@@ -291,7 +291,7 @@
                         },
                         {
                           "type": "text",
-                          "text": "$340",
+                          "text": "$350",
                           "align": "end",
                           "color": "#ffffff"
                         }
@@ -317,7 +317,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "$350",
+                      "text": "$360",
                       "align": "end",
                       "color": "#ffffff"
                     }
@@ -342,7 +342,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "嫩煎豬排",
+                      "text": "主廚豬排",
                       "weight": "bold",
                       "margin": "sm",
                       "flex": 0,
@@ -350,7 +350,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "$350",
+                      "text": "$380",
                       "align": "end",
                       "color": "#ffffff"
                     }
@@ -366,7 +366,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "嫩煎牛排",
+                      "text": "主廚牛排",
                       "weight": "bold",
                       "margin": "sm",
                       "flex": 0,
@@ -493,7 +493,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "$210",
+                      "text": "$230",
                       "align": "end",
                       "color": "#ffffff"
                     }
@@ -517,7 +517,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "$230",
+                      "text": "$250",
                       "align": "end",
                       "color": "#ffffff"
                     }
@@ -541,7 +541,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "$400",
+                      "text": "$450",
                       "align": "end",
                       "color": "#ffffff"
                     }
@@ -565,7 +565,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "$250",
+                      "text": "$260",
                       "align": "end",
                       "color": "#ffffff"
                     }
@@ -594,7 +594,7 @@
                         },
                         {
                           "type": "text",
-                          "text": "$280",
+                          "text": "$290",
                           "align": "end",
                           "color": "#ffffff"
                         }
@@ -620,7 +620,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "$300",
+                      "text": "$320",
                       "align": "end",
                       "color": "#ffffff"
                     }
@@ -805,30 +805,6 @@
                     },
                     {
                       "type": "text",
-                      "text": "檸檬香雞柳",
-                      "weight": "bold",
-                      "margin": "sm",
-                      "flex": 0,
-                      "color": "#ffffff"
-                    },
-                    {
-                      "type": "text",
-                      "text": "$160",
-                      "align": "end",
-                      "color": "#ffffff"
-                    }
-                  ]
-                },
-                {
-                  "type": "box",
-                  "layout": "baseline",
-                  "contents": [
-                    {
-                      "type": "icon",
-                      "url": "https://imgur.com/qFIdPh0.png"
-                    },
-                    {
-                      "type": "text",
                       "text": "原味薯條",
                       "weight": "bold",
                       "margin": "sm",
@@ -909,7 +885,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "$230",
+                      "text": "$235",
                       "align": "end",
                       "color": "#ffffff"
                     }
@@ -933,7 +909,7 @@
                     },
                     {
                       "type": "text",
-                      "text": "$230",
+                      "text": "$245",
                       "align": "end",
                       "color": "#ffffff"
                     }
