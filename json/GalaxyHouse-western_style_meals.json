@@ -1,6 +1,6 @@
 {
   "type": "flex",
-  "altText": "GalaxyHouse-中式桌菜菜單與菜色",
+  "altText": "GalaxyHouse-Buffet&桌菜",
   "contents": {
     "type": "carousel",
     "contents": [
@@ -12,7 +12,7 @@
           "contents": [
             {
               "type": "image",
-              "url": "https://thegalaxyhouse.com/images/uploads/Line@/western_style_meals/1.jpg",
+              "url": "https://thegalaxyhouse.com/images/line/buffet-cover-v1.jpg",
               "size": "full",
               "aspectMode": "cover",
               "aspectRatio": "2:3",
@@ -20,7 +20,7 @@
               "action": {
                 "type": "message",
                 "label": "action",
-                "text": "中式桌菜-說明"
+                "text": "我想詢問 Buffet&桌菜"
               }
             },
             {
@@ -198,7 +198,7 @@
                 },
                 {
                   "type": "image",
-                  "url": "https://thegalaxyhouse.com/images/uploads/Line@/western_style_meals/IMG_2585.jpg",
+                  "url": "https://thegalaxyhouse.com/images/line/buffet-dish-1-v1.jpg",
                   "size": "full",
                   "aspectRatio": "1:1",
                   "aspectMode": "cover",
@@ -266,7 +266,7 @@
             },
             {
               "type": "image",
-              "url": "https://thegalaxyhouse.com/images/uploads/Line@/western_style_meals/LINE_ALBUM_2025529%20Aaron%E6%89%B6%E8%BC%AA%E7%A4%BE_250812_26.jpg",
+              "url": "https://thegalaxyhouse.com/images/line/buffet-dish-2-v1.jpg",
               "size": "full",
               "aspectRatio": "2:1",
               "aspectMode": "cover"
@@ -339,7 +339,7 @@
             },
             {
               "type": "image",
-              "url": "https://thegalaxyhouse.com/images/uploads/Line@/western_style_meals/IMG_20250815_190619.jpg",
+              "url": "https://thegalaxyhouse.com/images/line/buffet-dish-3-v1.jpg",
               "size": "full",
               "aspectRatio": "1:1",
               "aspectMode": "cover"
