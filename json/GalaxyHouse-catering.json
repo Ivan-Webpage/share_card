@@ -59,7 +59,7 @@
         },
         {
           "type": "text",
-          "text": "餐點可客製化，附必要的台桌與桌巾、免洗碗筷。",
+          "text": "餐點可客製化",
           "color": "#FFFFFF",
           "size": "sm",
           "wrap": true
