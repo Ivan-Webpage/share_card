@@ -137,7 +137,7 @@
     },
     "hero": {
       "type": "image",
-      "url": "https://thegalaxyhouse.com/images/line/catering-v1.jpg",
+      "url": "https://thegalaxyhouse.com/images/line/catering-v1.jpg?v=1",
       "size": "full",
       "aspectRatio": "1040:600",
       "aspectMode": "cover"
