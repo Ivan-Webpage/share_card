@@ -1,0 +1,146 @@
+{
+  "type": "flex",
+  "altText": "GalaxyHouse-外燴活動",
+  "contents": {
+    "type": "bubble",
+    "body": {
+      "type": "box",
+      "layout": "vertical",
+      "backgroundColor": "#000000",
+      "paddingAll": "16px",
+      "spacing": "md",
+      "contents": [
+        {
+          "type": "box",
+          "layout": "vertical",
+          "spacing": "xs",
+          "contents": [
+            {
+              "type": "text",
+              "text": "Galaxy House 銀河會所 松山店",
+              "color": "#EFD07F",
+              "size": "xs",
+              "wrap": true
+            },
+            {
+              "type": "text",
+              "text": "外燴服務",
+              "color": "#FFFFFF",
+              "size": "xl",
+              "wrap": true,
+              "weight": "bold"
+            }
+          ]
+        },
+        {
+          "type": "separator",
+          "color": "#EFD07F"
+        },
+        {
+          "type": "box",
+          "layout": "vertical",
+          "contents": [
+            {
+              "type": "text",
+              "text": "$20,000 起",
+              "color": "#EFD07F",
+              "size": "xxl",
+              "wrap": true,
+              "weight": "bold"
+            },
+            {
+              "type": "text",
+              "text": "單場出餐金額，請於 20 天前預訂",
+              "color": "#AAAAAA",
+              "size": "xs",
+              "wrap": true
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "餐點可客製化，附必要的台桌與桌巾、免洗碗筷。",
+          "color": "#FFFFFF",
+          "size": "sm",
+          "wrap": true
+        },
+        {
+          "type": "text",
+          "text": "適合商務茶會、品牌發表、私人派對",
+          "color": "#AAAAAA",
+          "size": "xs",
+          "wrap": true
+        }
+      ]
+    },
+    "footer": {
+      "type": "box",
+      "layout": "horizontal",
+      "backgroundColor": "#000000",
+      "paddingAll": "16px",
+      "paddingTop": "0px",
+      "contents": [
+        {
+          "type": "box",
+          "layout": "vertical",
+          "borderWidth": "1px",
+          "borderColor": "#EFD07F",
+          "cornerRadius": "4px",
+          "paddingAll": "10px",
+          "action": {
+            "type": "uri",
+            "label": "作品照片",
+            "uri": "https://www.instagram.com/thegalaxyhouse.3/"
+          },
+          "contents": [
+            {
+              "type": "text",
+              "text": "作品照片",
+              "color": "#EFD07F",
+              "size": "sm",
+              "wrap": true,
+              "align": "center",
+              "weight": "bold"
+            }
+          ],
+          "flex": 1
+        },
+        {
+          "type": "box",
+          "layout": "vertical",
+          "borderWidth": "1px",
+          "borderColor": "#EFD07F",
+          "cornerRadius": "4px",
+          "paddingAll": "10px",
+          "action": {
+            "type": "postback",
+            "label": "詢問外燴",
+            "data": "action=ask_catering",
+            "inputOption": "openKeyboard",
+            "fillInText": "我想詢問外燴活動，初步需求:\n◆ 日期：\n◆ 用餐時間：\n◆ 活動地區：\n◆ 人數：\n◆ 每人預算：\n◆ 忌口食物：\n◆ 餐點方向(西餐、中餐等)："
+          },
+          "contents": [
+            {
+              "type": "text",
+              "text": "詢問外燴",
+              "color": "#EFD07F",
+              "size": "sm",
+              "wrap": true,
+              "align": "center",
+              "weight": "bold"
+            }
+          ],
+          "flex": 1
+        }
+      ],
+      "spacing": "md"
+    },
+    "hero": {
+      "type": "image",
+      "url": "https://thegalaxyhouse.com/images/line/catering-v1.jpg",
+      "size": "full",
+      "aspectRatio": "1040:600",
+      "aspectMode": "cover"
+    }
+  }
+}
