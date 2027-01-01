@@ -1,0 +1,360 @@
+{
+  "type": "flex",
+  "altText": "GalaxyHouse-北投店資訊",
+  "contents": {
+    "type": "carousel",
+    "contents": [
+      {
+        "type": "bubble",
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "backgroundColor": "#000000",
+          "paddingAll": "16px",
+          "spacing": "md",
+          "contents": [
+            {
+              "type": "box",
+              "layout": "vertical",
+              "spacing": "xs",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "Galaxy House 銀河會所",
+                  "color": "#EFD07F",
+                  "size": "xs",
+                  "wrap": true
+                },
+                {
+                  "type": "text",
+                  "text": "北投店",
+                  "color": "#FFFFFF",
+                  "size": "xl",
+                  "wrap": true,
+                  "weight": "bold"
+                }
+              ]
+            },
+            {
+              "type": "separator",
+              "color": "#EFD07F"
+            },
+            {
+              "type": "box",
+              "layout": "vertical",
+              "borderWidth": "1px",
+              "borderColor": "#EFD07F",
+              "cornerRadius": "4px",
+              "paddingAll": "10px",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "目前北投店試營運，招募工作夥伴，未來逐步開放五、六營業",
+                  "color": "#EFD07F",
+                  "size": "sm",
+                  "wrap": true
+                }
+              ]
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "spacing": "md",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "營業時間",
+                  "color": "#AAAAAA",
+                  "size": "sm",
+                  "wrap": true,
+                  "flex": 4
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "flex": 7,
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "星期日 15:00~22:00",
+                      "color": "#FFFFFF",
+                      "size": "sm",
+                      "wrap": true,
+                      "align": "end",
+                      "weight": "bold"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "spacing": "md",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "消費方式",
+                  "color": "#AAAAAA",
+                  "size": "sm",
+                  "wrap": true,
+                  "flex": 4
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "flex": 7,
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "一杯飲料",
+                      "color": "#FFFFFF",
+                      "size": "sm",
+                      "wrap": true,
+                      "align": "end",
+                      "weight": "bold"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "box",
+              "layout": "horizontal",
+              "spacing": "md",
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "地址",
+                  "color": "#AAAAAA",
+                  "size": "sm",
+                  "wrap": true,
+                  "flex": 4
+                },
+                {
+                  "type": "box",
+                  "layout": "vertical",
+                  "flex": 7,
+                  "contents": [
+                    {
+                      "type": "text",
+                      "text": "臺北市北投區八仙里承德路七段401巷989弄90號",
+                      "color": "#FFFFFF",
+                      "size": "sm",
+                      "wrap": true,
+                      "align": "end",
+                      "weight": "bold"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "footer": {
+          "type": "box",
+          "layout": "horizontal",
+          "backgroundColor": "#000000",
+          "paddingAll": "16px",
+          "paddingTop": "0px",
+          "contents": [
+            {
+              "type": "box",
+              "layout": "vertical",
+              "borderWidth": "1px",
+              "borderColor": "#EFD07F",
+              "cornerRadius": "4px",
+              "paddingAll": "10px",
+              "action": {
+                "type": "uri",
+                "label": "地圖導航",
+                "uri": "https://www.google.com/maps/search/?api=1&query=%E8%87%BA%E5%8C%97%E5%B8%82%E5%8C%97%E6%8A%95%E5%8D%80%E5%85%AB%E4%BB%99%E9%87%8C%E6%89%BF%E5%BE%B7%E8%B7%AF%E4%B8%83%E6%AE%B5401%E5%B7%B7989%E5%BC%8490%E8%99%9F"
+              },
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "地圖導航",
+                  "color": "#EFD07F",
+                  "size": "sm",
+                  "wrap": true,
+                  "align": "center",
+                  "weight": "bold"
+                }
+              ],
+              "flex": 1
+            },
+            {
+              "type": "box",
+              "layout": "vertical",
+              "borderWidth": "1px",
+              "borderColor": "#EFD07F",
+              "cornerRadius": "4px",
+              "paddingAll": "10px",
+              "action": {
+                "type": "uri",
+                "label": "官網介紹",
+                "uri": "https://thegalaxyhouse.com/branchShop/Beitou/"
+              },
+              "contents": [
+                {
+                  "type": "text",
+                  "text": "官網介紹",
+                  "color": "#EFD07F",
+                  "size": "sm",
+                  "wrap": true,
+                  "align": "center",
+                  "weight": "bold"
+                }
+              ],
+              "flex": 1
+            }
+          ],
+          "spacing": "md"
+        },
+        "hero": {
+          "type": "image",
+          "url": "https://thegalaxyhouse.com/images/album/beitou/cover-v1.jpg?v=1",
+          "size": "full",
+          "aspectRatio": "3:2",
+          "aspectMode": "cover"
+        }
+      },
+      {
+        "type": "bubble",
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "paddingAll": "0px",
+          "spacing": "xs",
+          "justifyContent": "center",
+          "backgroundColor": "#000000",
+          "contents": [
+            {
+              "type": "image",
+              "url": "https://thegalaxyhouse.com/images/line/beitou-menu-v1.jpg?v=1",
+              "size": "full",
+              "aspectRatio": "2268:3213",
+              "aspectMode": "cover",
+              "action": {
+                "type": "uri",
+                "label": "官網介紹",
+                "uri": "https://thegalaxyhouse.com/branchShop/Beitou/"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "bubble",
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "paddingAll": "0px",
+          "spacing": "xs",
+          "justifyContent": "center",
+          "backgroundColor": "#000000",
+          "contents": [
+            {
+              "type": "image",
+              "url": "https://thegalaxyhouse.com/images/album/beitou/deck-v1.jpg?v=1",
+              "size": "full",
+              "aspectRatio": "300:262",
+              "aspectMode": "cover",
+              "action": {
+                "type": "uri",
+                "label": "官網介紹",
+                "uri": "https://thegalaxyhouse.com/branchShop/Beitou/"
+              }
+            },
+            {
+              "type": "image",
+              "url": "https://thegalaxyhouse.com/images/album/beitou/lawn-v1.jpg?v=1",
+              "size": "full",
+              "aspectRatio": "300:262",
+              "aspectMode": "cover",
+              "action": {
+                "type": "uri",
+                "label": "官網介紹",
+                "uri": "https://thegalaxyhouse.com/branchShop/Beitou/"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "bubble",
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "paddingAll": "0px",
+          "spacing": "xs",
+          "justifyContent": "center",
+          "backgroundColor": "#000000",
+          "contents": [
+            {
+              "type": "image",
+              "url": "https://thegalaxyhouse.com/images/album/beitou/fire-v1.jpg?v=1",
+              "size": "full",
+              "aspectRatio": "300:262",
+              "aspectMode": "cover",
+              "action": {
+                "type": "uri",
+                "label": "官網介紹",
+                "uri": "https://thegalaxyhouse.com/branchShop/Beitou/"
+              }
+            },
+            {
+              "type": "image",
+              "url": "https://thegalaxyhouse.com/images/album/beitou/table-v1.jpg?v=1",
+              "size": "full",
+              "aspectRatio": "300:262",
+              "aspectMode": "cover",
+              "action": {
+                "type": "uri",
+                "label": "官網介紹",
+                "uri": "https://thegalaxyhouse.com/branchShop/Beitou/"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "bubble",
+        "body": {
+          "type": "box",
+          "layout": "vertical",
+          "paddingAll": "0px",
+          "spacing": "xs",
+          "justifyContent": "center",
+          "backgroundColor": "#000000",
+          "contents": [
+            {
+              "type": "image",
+              "url": "https://thegalaxyhouse.com/images/album/beitou/sign-v1.jpg?v=1",
+              "size": "full",
+              "aspectRatio": "300:262",
+              "aspectMode": "cover",
+              "action": {
+                "type": "uri",
+                "label": "官網介紹",
+                "uri": "https://thegalaxyhouse.com/branchShop/Beitou/"
+              }
+            },
+            {
+              "type": "image",
+              "url": "https://thegalaxyhouse.com/images/album/beitou/lights-v1.jpg?v=1",
+              "size": "full",
+              "aspectRatio": "300:262",
+              "aspectMode": "cover",
+              "action": {
+                "type": "uri",
+                "label": "官網介紹",
+                "uri": "https://thegalaxyhouse.com/branchShop/Beitou/"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}
