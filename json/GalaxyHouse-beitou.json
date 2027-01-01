@@ -22,7 +22,7 @@
           "contents": [
             {
               "type": "text",
-              "text": "銀河會所 北投店",
+              "text": "銀河會所 北投店（試營運）",
               "color": "#FFFFFF",
               "size": "md",
               "wrap": true,
@@ -38,7 +38,7 @@
               "contents": [
                 {
                   "type": "text",
-                  "text": "目前北投店試營運，招募工作夥伴，未來逐步開放五、六營業",
+                  "text": "目前北投店試營運，招募工作夥伴，未來預計開放五、六營業",
                   "color": "#EFD07F",
                   "size": "xs",
                   "wrap": true
@@ -52,11 +52,11 @@
               "contents": [
                 {
                   "type": "text",
-                  "text": "營業時間",
+                  "text": "暫定營運時間",
                   "color": "#AAAAAA",
                   "size": "xs",
                   "wrap": true,
-                  "flex": 3
+                  "flex": 4
                 },
                 {
                   "type": "text",
@@ -66,7 +66,7 @@
                   "wrap": true,
                   "weight": "bold",
                   "align": "end",
-                  "flex": 9
+                  "flex": 8
                 }
               ]
             },
@@ -81,7 +81,7 @@
                   "color": "#AAAAAA",
                   "size": "xs",
                   "wrap": true,
-                  "flex": 3
+                  "flex": 4
                 },
                 {
                   "type": "text",
@@ -91,7 +91,7 @@
                   "wrap": true,
                   "weight": "bold",
                   "align": "end",
-                  "flex": 9
+                  "flex": 8
                 }
               ]
             },
@@ -106,7 +106,7 @@
                   "color": "#AAAAAA",
                   "size": "xs",
                   "wrap": true,
-                  "flex": 3
+                  "flex": 4
                 },
                 {
                   "type": "text",
@@ -116,7 +116,7 @@
                   "wrap": true,
                   "weight": "bold",
                   "align": "end",
-                  "flex": 9
+                  "flex": 8
                 }
               ]
             }
